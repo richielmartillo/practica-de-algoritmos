@@ -1,0 +1,9 @@
+let sequencia = [5, 10, 15, 20];
+
+let proximonumero = sequencia[sequencia.length - 1] + 5;
+
+sequencia.sush(proximoNumero);
+
+console.log(sequencia);
+
+
